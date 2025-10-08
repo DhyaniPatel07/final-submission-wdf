@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>User Registration</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 30px;
+        }
+        form {
+            max-width: 400px;
+            padding: 20px;
+            border: 1px solid #ccc;
+            border-radius: 8px;
+        }
+        label {
+            display: block;
+            margin-top: 10px;
+        }
+        input {
+            width: 100%;
+            padding: 8px;
+            margin-top: 5px;
+        }
+        .error {
+            color: red;
+            font-size: 0.9em;
+        }
+        #strength {
+            margin-top: 5px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+<h2>User Registration</h2>
+<form id="registerForm" novalidate>
+    <label>Full Name:
+        <input type="text" id="name" required>
+        <span class="error" id="nameError"></span>
+    </label>
+
+    <label>Email:
+        <input type="email" id="email" required>
+        <span class="error" id="emailError"></span>
+    </label>
+
+    <label>Age:
+        <input type="number" id="age" min="10" max="80" required>
+        <span class="error" id="ageError"></span>
+    </label>
+
+    <label>Password:
+        <input type="password" id="password" required>
+        <span class="error" id="passwordError"></span>
+        <div id="strength"></div>
+    </label>
+
+    <label>Confirm Password:
+        <input type="password" id="confirmPassword" required>
+        <span class="error" id="confirmError"></span>
+    </label>
+
+    <button type="submit">Register</button>
+</form>
+
+<!-- Link to external JS file -->
+<script src="script.js"></script>
+
+</body>
+</html>
